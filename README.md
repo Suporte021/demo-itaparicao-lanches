@@ -27,7 +27,7 @@ O botão de contato abre o Instagram @itaparicao_lanches, porque o telefone publ
 - **HTML**: o texto e a estrutura da página (`index.html`).
 - **CSS**: as cores, o fundo com textura e o layout (`css/style.css` e `css/theme.css`).
 - **JavaScript**: o menu do celular, as animações ao rolar e o carrossel (`js/main.js`).
-- **Hospedagem**: Render, como **Static Site** (site estático). Não precisa de servidor nem de banco de dados.
+- **Hospedagem**: GitHub Pages e Render, como **Static Site** (site estático). Não precisa de servidor nem de banco de dados.
 
 Se você já mexe com Python, pense assim: o HTML é o conteúdo, o CSS é a aparência e o JavaScript é o comportamento. Não há instalação de pacotes.
 
@@ -55,7 +55,14 @@ Depois abra http://localhost:8000
 
 ## Publicar de novo
 
-O site fica no Render como Static Site, ligado à branch `main`. Quando os arquivos da `main` mudam, o Render publica a versão nova sozinho.
+O site é publicado em dois lugares:
+
+- GitHub Pages, a partir da raiz da branch `main`: https://suporte021.github.io/demo-itaparicao-lanches/
+- Render, como Static Site, ligado à branch `main`: https://demo-itaparicao-lanches.onrender.com/
+
+Quando os arquivos da `main` mudam, os dois publicam a versão nova sozinhos.
+
+Configuração do Render:
 
 - Build command: `echo site pronto`
 - Publish directory: `.`
